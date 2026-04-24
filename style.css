@@ -1,0 +1,240 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1a1a1a, #0d0d0d);
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  max-width: 600px;
+  width: 100%;
+  border-radius: 12px;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  gap: 12px;
+  transition: 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.6);
+}
+
+.container h1 {
+  font-weight: 500;
+  color: #fff;
+}
+
+/* İNPUT GROUPS */
+
+.input-cont {
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+#input-value {
+  flex: 1;
+  padding: 16px;
+  border-radius: 12px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transition: 0.3s ease;
+  font-size: 0.9rem;
+}
+
+#input-value:focus {
+  transform: scale(1.02);
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.6);
+}
+
+#add-btn {
+  max-width: 75px;
+  width: 100%;
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.3s ease;
+}
+
+#add-btn:hover {
+  transform: scale(1.02);
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.6);
+}
+
+#search-input {
+  width: 80%;
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 6px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transition: 0.3s ease;
+  font-size: 0.9rem;
+}
+
+#search-input:focus {
+  transform: scale(1.02);
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.6);
+}
+
+/* MENU - Lİ PARTS */
+
+#menu {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#menu li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 12px;
+  margin: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  border-radius: 12px;
+  color: #fff;
+  opacity: 0.8;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+  word-break: break-all;
+  animation: fadeIn 0.3s ease forwards;
+}
+
+#menu li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+#menu li button {
+  background: rgba(255, 0, 0, 0.2);
+  padding: 3px 6px;
+  outline: none;
+  border: none;
+  border-radius: 4px;
+  color: #ff4d4d;
+  cursor: pointer;
+  font-weight: 550;
+  transition: all 0.3s ease;
+}
+
+#menu li button:hover {
+  transform: scale(1.05);
+  background: rgba(255, 0, 0, 0.4);
+}
+
+#menu li span {
+  transition: 0.3s ease-in-out;
+}
+
+/* TOGGLE WİTH DONE CLASS */
+
+.done {
+  text-decoration: line-through;
+  opacity: 0.4;
+  transition: 0.3s ease;
+}
+
+/* FILTER BUTTONS */
+
+.filter-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.filter-buttons button {
+  min-width: 75px;
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: 0.3s ease;
+}
+
+.filter-buttons button.active {
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.1);
+  transform: scale(1.05);
+}
+
+.filter-buttons button:hover {
+  transform: scale(1.01);
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
+}
+
+/* MESSAGES  */
+
+#counter {
+  color: #fff;
+  font-size: 1rem;
+  margin-top: 8px;
+  transition: 0.3s ease;
+  opacity: 0.8;
+}
+
+.empty {
+  text-align: center;
+  opacity: 0.8;
+  margin: 20px;
+  font-size: 1rem;
+  color: #fff;
+  letter-spacing: 0.5px;
+  animation: forwards fadeIn 0.3s ease;
+  font-weight: 300;
+}
+
+/* BASİC FADEIN ANİMATİONS */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
